@@ -81,4 +81,4 @@ Windows Firewall was enabled for Domain, Private, and Public profiles.
 Successfully configured and verified basic firewall rules using Windows Defender Firewall. This task provided practical experience in managing firewall settings and understanding how firewalls help protect systems by filtering network traffic.
 
 ## Screenshots
-Screenshots of firewall configuration and PowerShell verification are included in the `screenshots` folder.
+Screenshots of firewall configuration and PowerShell verification are included in the `Screenshots` folder.
